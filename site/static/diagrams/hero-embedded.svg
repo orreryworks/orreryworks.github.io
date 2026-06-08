@@ -1,7 +1,7 @@
-<svg height="835.42017" viewBox="0 0 739.6019 835.42017" width="739.6019" xmlns="http://www.w3.org/2000/svg">
+<svg height="499.56665" viewBox="0 0 1213.2886 499.56665" width="1213.2886" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <clipPath id="clip-layer-0">
-<rect height="365.53778" width="567.60187" x="0" y="12.528748"/>
+<rect height="327.56665" width="485.08075" x="0" y="15.566666"/>
 </clipPath>
 </defs>
 <defs>
@@ -9,116 +9,116 @@
 <path d="M 0 0 L 10 5 L 0 10 z" fill="black" fill-opacity="1"/>
 </marker>
 </defs>
-<g transform="translate(50.000946, 49.998886)">
+<g transform="translate(50, 50)">
 <g>
 <g>
 <g data-layer="content">
-<rect fill="rgb(230.00002, 243.00002, 255)" fill-opacity="1" height="435.53778" rx="5" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="2" width="637.60187" x="0.99905396" y="1.0011139"/>
-<rect fill="rgb(230.00002, 243.00002, 255)" fill-opacity="1" height="92.942505" rx="5" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="2" width="190.85919" x="224.37039" y="641.47876"/>
-<rect fill="rgb(224.00002, 240.00002, 224.00002)" fill-opacity="1" height="92.942505" rx="0" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="2" width="183.13441" x="154.23279" y="492.53876"/>
+<rect fill="rgb(230.00002, 243.00002, 255)" fill-opacity="1" height="397.56665" rx="5" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="2" width="555.08075" x="1" y="1"/>
+<rect fill="rgb(230.00002, 243.00002, 255)" fill-opacity="1" height="86.86667" rx="5" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="2" width="158.85222" x="953.43634" y="1"/>
+<rect fill="rgb(224.00002, 240.00002, 224.00002)" fill-opacity="1" height="86.86667" rx="0" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="2" width="153.17319" x="685.1185" y="1"/>
 </g>
 <g data-layer="arrow">
-<path d="M 269.42 586.9 C 276.3 600.56, 283.88 615.62, 296.16 639.99" fill="none" marker-end="url(#arrow-right-black)" stroke="black" stroke-dasharray="5,5" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
-<path d="M 269.11 437.75 C 265.57 452.99, 262.22 467.39, 256.69 491.18" fill="none" marker-end="url(#arrow-right-black)" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
-<path d="M 340.94 640.12 C 347.37 623.53, 353.59 604.5, 356.8 586.48 C 364.69 542.25, 365.46 494.7, 361.61 437.7" fill="none" marker-end="url(#arrow-right-black)" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
+<path d="M 839.29175 44.433334 L 952.43634 44.433334" fill="none" marker-end="url(#arrow-right-black)" stroke="black" stroke-dasharray="5,5" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
+<path d="M 557.08075 110.22538 L 684.1185 69.37944" fill="none" marker-end="url(#arrow-right-black)" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
+<path d="M 952.43634 60.996807 L 557.08075 142.4189" fill="none" marker-end="url(#arrow-right-black)" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
 </g>
 <g data-layer="text_background">
-<rect fill="rgba(255, 255, 255, 0.85)" fill-opacity="0.85" height="22.942505" rx="3" width="113.09546" x="224.21725" y="597.95746"/>
-<rect fill="rgba(255, 255, 255, 0.85)" fill-opacity="0.85" height="22.942505" rx="3" width="51.01471" x="238.13892" y="449.7875"/>
-<rect fill="rgba(255, 255, 255, 0.85)" fill-opacity="0.85" height="22.942505" rx="3" width="131.99341" x="291.97327" y="568.45624"/>
+<rect fill="rgba(255, 255, 255, 0.85)" fill-opacity="0.85" height="16.866669" rx="3" width="83.14453" x="854.29175" y="36"/>
+<rect fill="rgba(255, 255, 255, 0.85)" fill-opacity="0.85" height="16.866669" rx="3" width="37.504517" x="601.84735" y="81.36908"/>
+<rect fill="rgba(255, 255, 255, 0.85)" fill-opacity="0.85" height="16.866669" rx="3" width="97.03772" x="706.2397" y="93.27452"/>
 </g>
 <g data-layer="text">
-<text dominant-baseline="central" font-family="Arial" font-size="15" text-anchor="middle" x="319.8" y="-10.470137">
+<text dominant-baseline="central" font-family="Arial" font-size="11pt" text-anchor="middle" x="278.54037" y="-7.4333334">
 
-<tspan dy="22.942501" x="319.8">Payment Processor</tspan>
+<tspan dy="16.866667" x="278.54037">Payment Processor</tspan>
 </text>
-<text dominant-baseline="central" font-family="Arial" font-size="15" text-anchor="middle" x="319.8" y="665.0075">
+<text dominant-baseline="central" font-family="Arial" font-size="11pt" text-anchor="middle" x="1032.8624" y="27.566668">
 
-<tspan dy="22.942501" x="319.8">Merchant API</tspan>
+<tspan dy="16.866667" x="1032.8624">Merchant API</tspan>
 </text>
-<text dominant-baseline="central" font-family="Arial" font-size="15" text-anchor="middle" x="245.8" y="516.0675">
+<text dominant-baseline="central" font-family="Arial" font-size="11pt" text-anchor="middle" x="761.70514" y="27.566668">
 
-<tspan dy="22.942501" x="245.8">Bank Ledger</tspan>
+<tspan dy="16.866667" x="761.70514">Bank Ledger</tspan>
 </text>
-<text dominant-baseline="central" font-family="Arial" font-size="15" text-anchor="middle" x="280.76498" y="586.4862">
+<text dominant-baseline="central" font-family="Arial" font-size="11pt" text-anchor="middle" x="895.864" y="27.566668">
 
-<tspan dy="22.942501" x="280.76498">Confirmation</tspan>
+<tspan dy="16.866667" x="895.864">Confirmation</tspan>
 </text>
-<text dominant-baseline="central" font-family="Arial" font-size="15" text-anchor="middle" x="263.64627" y="438.31625">
+<text dominant-baseline="central" font-family="Arial" font-size="11pt" text-anchor="middle" x="620.5996" y="72.935745">
 
-<tspan dy="22.942501" x="263.64627">Settle</tspan>
+<tspan dy="16.866667" x="620.5996">Settle</tspan>
 </text>
-<text dominant-baseline="central" font-family="Arial" font-size="15" text-anchor="middle" x="357.96997" y="556.985">
+<text dominant-baseline="central" font-family="Arial" font-size="11pt" text-anchor="middle" x="754.75854" y="84.84119">
 
-<tspan dy="22.942501" x="357.96997">Charge $42.00</tspan>
+<tspan dy="16.866667" x="754.75854">Charge $42.00</tspan>
 </text>
 </g>
 </g>
 </g>
-<g clip-path="url(#clip-layer-0)" transform="translate(34.999054, 22.472366)">
+<g clip-path="url(#clip-layer-0)" transform="translate(35, 19.433334)">
 <g>
 <g data-layer="lifeline">
-<line fill-opacity="1" stroke="black" stroke-dasharray="5,5" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1" x1="501.66223" x2="501.66223" y1="107.47125" y2="378.06653"/>
-<line fill-opacity="1" stroke="black" stroke-dasharray="5,5" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1" x1="287.6828" x2="287.6828" y1="107.47125" y2="378.06653"/>
-<line fill-opacity="1" stroke="black" stroke-dasharray="5,5" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1" x1="73.703354" x2="73.703354" y1="107.47125" y2="378.06653"/>
+<line fill-opacity="1" stroke="black" stroke-dasharray="5,5" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1" x1="427.07" x2="427.07" y1="104.433334" y2="343.13333"/>
+<line fill-opacity="1" stroke="black" stroke-dasharray="5,5" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1" x1="245.39421" x2="245.39421" y1="104.433334" y2="343.13333"/>
+<line fill-opacity="1" stroke="black" stroke-dasharray="5,5" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1" x1="63.718426" x2="63.718426" y1="104.433334" y2="343.13333"/>
 </g>
 <g data-layer="content">
-<rect fill="rgb(240.00002, 230.00002, 255)" fill-opacity="1" height="92.942505" rx="0" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="2" width="129.87923" x="436.72263" y="13.528748"/>
-<rect fill="rgb(224.00002, 240.00002, 224.00002)" fill-opacity="1" height="92.942505" rx="0" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="2" width="125.45671" x="224.95444" y="13.528748"/>
-<rect fill="rgb(255, 243.00002, 224.00002)" fill-opacity="1" height="92.942505" rx="0" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="2" width="145.40671" x="1" y="13.528748"/>
+<rect fill="rgb(240.00002, 230.00002, 255)" fill-opacity="1" height="86.86667" rx="0" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="2" width="114.021484" x="370.05927" y="16.566666"/>
+<rect fill="rgb(224.00002, 240.00002, 224.00002)" fill-opacity="1" height="86.86667" rx="0" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="2" width="110.77019" x="190.00912" y="16.566666"/>
+<rect fill="rgb(255, 243.00002, 224.00002)" fill-opacity="1" height="86.86667" rx="0" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="2" width="125.43685" x="1" y="16.566666"/>
 </g>
 <g data-layer="fragment">
-<rect fill="none" height="117.23901" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1" width="253.97943" x="267.6828" y="207.88501"/>
-<path d="M 338.9054 207.88501 L 338.9054 224.23901 L 328.9054 234.23901 L 267.6828 234.23901" fill="white" fill-opacity="1" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
+<rect fill="none" height="100.533325" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1" width="221.67578" x="225.39423" y="195.73334"/>
+<path d="M 285.39618 195.73334 L 285.39618 207.53334 L 275.39618 217.53334 L 225.39423 217.53334" fill="white" fill-opacity="1" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
 </g>
 <g data-layer="arrow">
-<path d="M 73.703354 181.41376 L 287.6828 181.41376" fill="none" marker-end="url(#arrow-right-black)" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
-<path d="M 287.6828 260.71027 L 501.66223 260.71027" fill="none" marker-end="url(#arrow-right-black)" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
-<path d="M 501.66223 298.65277 L 287.6828 298.65277" fill="none" marker-end="url(#arrow-right-black)" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
-<path d="M 287.6828 351.59528 L 73.703354 351.59528" fill="none" marker-end="url(#arrow-right-black)" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
+<path d="M 63.718426 172.3 L 245.39421 172.3" fill="none" marker-end="url(#arrow-right-black)" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
+<path d="M 245.39421 240.96667 L 427.07 240.96667" fill="none" marker-end="url(#arrow-right-black)" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
+<path d="M 427.07 272.8333 L 245.39421 272.8333" fill="none" marker-end="url(#arrow-right-black)" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
+<path d="M 245.39421 319.69998 L 63.718426 319.69998" fill="none" marker-end="url(#arrow-right-black)" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-opacity="1" stroke-width="1"/>
 </g>
 <g data-layer="text_background">
-<rect fill="rgba(255, 255, 255, 0.85)" fill-opacity="0.85" height="22.942505" rx="3" width="46.572723" x="157.40672" y="169.9425"/>
-<rect fill="rgba(255, 255, 255, 0.85)" fill-opacity="0.85" height="22.942505" rx="3" width="64.31146" x="362.51678" y="249.23901"/>
-<rect fill="rgba(255, 255, 255, 0.85)" fill-opacity="0.85" height="22.942505" rx="3" width="33.25647" x="378.04428" y="287.18152"/>
-<rect fill="rgba(255, 255, 255, 0.85)" fill-opacity="0.85" height="22.942505" rx="3" width="56.54773" x="152.41922" y="340.12402"/>
+<rect fill="rgba(255, 255, 255, 0.85)" fill-opacity="0.85" height="16.866669" rx="3" width="34.238922" x="137.43686" y="163.86667"/>
+<rect fill="rgba(255, 255, 255, 0.85)" fill-opacity="0.85" height="16.866669" rx="3" width="47.27997" x="312.59213" y="232.53334"/>
+<rect fill="rgba(255, 255, 255, 0.85)" fill-opacity="0.85" height="16.866638" rx="3" width="24.449219" x="324.0075" y="264.4"/>
+<rect fill="rgba(255, 255, 255, 0.85)" fill-opacity="0.85" height="16.866638" rx="3" width="41.572266" x="133.77019" y="311.26666"/>
 </g>
 <g data-layer="text">
-<text dominant-baseline="central" font-family="Arial" font-size="15" text-anchor="middle" x="501.66223" y="37.0575">
+<text dominant-baseline="central" font-family="Arial" font-size="11pt" text-anchor="middle" x="427.07" y="43.13333">
 
-<tspan dy="22.942501" x="501.66223">notifier</tspan>
+<tspan dy="16.866667" x="427.07">notifier</tspan>
 </text>
-<text dominant-baseline="central" font-family="Arial" font-size="15" text-anchor="middle" x="287.6828" y="37.0575">
+<text dominant-baseline="central" font-family="Arial" font-size="11pt" text-anchor="middle" x="245.39421" y="43.13333">
 
-<tspan dy="22.942501" x="287.6828">ledger</tspan>
+<tspan dy="16.866667" x="245.39421">ledger</tspan>
 </text>
-<text dominant-baseline="central" font-family="Arial" font-size="15" text-anchor="middle" x="73.703354" y="37.0575">
+<text dominant-baseline="central" font-family="Arial" font-size="11pt" text-anchor="middle" x="63.718426" y="43.13333">
 
-<tspan dy="22.942501" x="73.703354">validator</tspan>
+<tspan dy="16.866667" x="63.718426">validator</tspan>
 </text>
-<text dominant-baseline="central" fill="black" fill-opacity="1" font-family="Arial" font-size="12" text-anchor="middle" x="298.2941" y="202.70801">
+<text dominant-baseline="central" fill="black" fill-opacity="1" font-family="Arial" font-size="9pt" text-anchor="middle" x="250.3952" y="192.83333">
 
-<tspan dy="18.354" x="298.2941">critical</tspan>
+<tspan dy="13.799999" x="250.3952">critical</tspan>
 </text>
-<text dominant-baseline="central" fill="rgb(102.00001, 102.00001, 102.00001)" fill-opacity="1" font-family="Arial" font-size="11" text-anchor="middle" x="392.91663" y="204.23752">
+<text dominant-baseline="central" fill="rgb(102.00001, 102.00001, 102.00001)" fill-opacity="1" font-family="Arial" font-size="8pt" text-anchor="middle" x="328.0264" y="194.36667">
 
-<tspan dy="16.8245" x="392.91663">[Transaction]</tspan>
+<tspan dy="12.266666" x="328.0264">[Transaction]</tspan>
 </text>
-<text dominant-baseline="central" font-family="Arial" font-size="15" text-anchor="middle" x="180.69308" y="158.47125">
+<text dominant-baseline="central" font-family="Arial" font-size="11pt" text-anchor="middle" x="154.55632" y="155.43333">
 
-<tspan dy="22.942501" x="180.69308">Debit</tspan>
+<tspan dy="16.866667" x="154.55632">Debit</tspan>
 </text>
-<text dominant-baseline="central" font-family="Arial" font-size="15" text-anchor="middle" x="394.67252" y="237.76776">
+<text dominant-baseline="central" font-family="Arial" font-size="11pt" text-anchor="middle" x="336.23212" y="224.1">
 
-<tspan dy="22.942501" x="394.67252">Record</tspan>
+<tspan dy="16.866667" x="336.23212">Record</tspan>
 </text>
-<text dominant-baseline="central" font-family="Arial" font-size="15" text-anchor="middle" x="394.67252" y="275.71027">
+<text dominant-baseline="central" font-family="Arial" font-size="11pt" text-anchor="middle" x="336.23212" y="255.96664">
 
-<tspan dy="22.942501" x="394.67252">Ack</tspan>
+<tspan dy="16.866667" x="336.23212">Ack</tspan>
 </text>
-<text dominant-baseline="central" font-family="Arial" font-size="15" text-anchor="middle" x="180.69308" y="328.65277">
+<text dominant-baseline="central" font-family="Arial" font-size="11pt" text-anchor="middle" x="154.55632" y="302.8333">
 
-<tspan dy="22.942501" x="180.69308">Result</tspan>
+<tspan dy="16.866667" x="154.55632">Result</tspan>
 </text>
 </g>
 </g>
